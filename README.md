@@ -249,8 +249,8 @@ docker-compose up -d
 
 | Platform | Webhook Path |
 |----------|-------------|
-| TikTok (start) | `205b7271-5246-4e81-80b4-7b93579ab006` |
-| TikTok (scrape) | `8a4b64f3-ac29-4591-a1b7-4c2089f92bb4` |
+| TikTok (start) | configurable via `.env` |
+| TikTok (scrape) | configurable via `.env` |
 | Instagram | `instagram-start` / `instagram-scrape` |
 | Facebook | `facebook-start` / `facebook-scrape` |
 | YouTube | configurable via `.env` |
